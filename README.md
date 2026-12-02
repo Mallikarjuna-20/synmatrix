@@ -10,6 +10,14 @@ A full-stack user registration and management application. The React interface c
 - View, activate/deactivate, and delete users
 - Validate form data and hash passwords before storing them
 
+## Screenshots
+
+The sample record in the user-management screenshot has been redacted for privacy.
+
+![Registration form](docs/screenshots/registration-form.png)
+
+![User management table and actions](docs/screenshots/user-management.png)
+
 ## Tech Stack
 
 - Frontend: React, Vite
