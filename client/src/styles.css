@@ -1,0 +1,78 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #18212f;
+  background: #f3f6fa;
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+
+.page { max-width: 1500px; margin: 0 auto; padding: 24px; }
+.topbar { display: flex; align-items: end; margin-bottom: 18px; }
+.topbar h1, .section-heading h2 { margin: 0; }
+.eyebrow { color: #64748b; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; margin: 0 0 4px; }
+.card { background: white; border: 1px solid #e2e8f0; border-radius: 12px; box-shadow: 0 4px 16px rgba(15, 23, 42, .04); }
+.form-card { padding: 20px; }
+.section-heading { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 16px; }
+.form-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px 18px; }
+.form-grid label, .form-grid fieldset { display: flex; flex-direction: column; gap: 7px; min-width: 0; }
+.form-grid fieldset { border: 0; padding: 0; margin: 0; }
+.form-grid legend { margin-bottom: 7px; }
+.full-width { grid-column: 1 / -1; }
+.inline-label { display: inline-flex !important; flex-direction: row !important; align-items: center; gap: 6px !important; margin-right: 14px; }
+input, select, textarea { width: 100%; border: 1px solid #cbd5e1; border-radius: 7px; padding: 9px 10px; background: white; }
+fieldset input { width: auto; }
+textarea { resize: vertical; }
+.error { min-height: 15px; color: #dc2626; font-size: 12px; }
+.actions { display: flex; gap: 10px; margin-top: 14px; }
+.primary, .secondary, .text-button { border-radius: 7px; border: 1px solid #2563eb; padding: 9px 14px; }
+.primary { background: #2563eb; color: white; }
+.secondary { background: white; color: #334155; border-color: #cbd5e1; }
+.text-button { background: transparent; border: 0; color: #2563eb; padding: 4px; }
+button:disabled { opacity: .6; cursor: wait; }
+.preview { width: 64px; height: 64px; object-fit: cover; border-radius: 8px; }
+.terms { display: block !important; }
+.grid-section { margin-top: 22px; }
+.filters { display: flex; gap: 8px; }
+.filters input { min-width: 220px; }
+.filters select { width: 150px; }
+.table-card { overflow: hidden; }
+.table-scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { padding: 11px 10px; border-bottom: 1px solid #e2e8f0; text-align: left; white-space: nowrap; }
+th { background: #f8fafc; color: #475569; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
+.avatar { width: 42px; height: 42px; border-radius: 50%; object-fit: cover; display: inline-grid; place-items: center; }
+.placeholder { background: #dbeafe; color: #1d4ed8; font-weight: 700; }
+.status { border-radius: 999px; padding: 4px 8px; font-size: 12px; font-weight: 700; }
+.status.active { background: #dcfce7; color: #166534; }
+.status.inactive { background: #fee2e2; color: #991b1b; }
+.row-actions { display: flex; gap: 5px; }
+.row-actions button { border: 1px solid #cbd5e1; background: white; border-radius: 5px; padding: 5px 7px; color: #334155; font-size: 12px; }
+.row-actions .danger { color: #dc2626; }
+.notice { border-radius: 8px; padding: 10px 12px; margin-bottom: 12px; }
+.success { background: #dcfce7; color: #166534; }
+.error-notice { background: #fee2e2; color: #991b1b; }
+.empty { text-align: center; color: #64748b; padding: 24px; }
+.modal-backdrop { position: fixed; inset: 0; z-index: 20; background: rgba(15, 23, 42, .55); display: grid; place-items: center; padding: 20px; }
+.modal { width: min(760px, 100%); max-height: 90vh; overflow-y: auto; padding: 20px; }
+.detail-avatar { width: 92px; height: 92px; border-radius: 50%; object-fit: cover; margin-bottom: 12px; }
+.details-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.details-grid div { border-bottom: 1px solid #edf2f7; padding-bottom: 8px; }
+.details-grid dt { color: #64748b; font-size: 12px; }
+.details-grid dd { margin: 4px 0 0; overflow-wrap: anywhere; }
+
+@media (max-width: 900px) {
+  .form-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .page { padding: 12px; }
+  .form-grid { grid-template-columns: 1fr; }
+  .full-width { grid-column: auto; }
+  .filters { width: 100%; flex-wrap: wrap; }
+  .filters input { min-width: 0; flex: 1; }
+  .section-heading { align-items: flex-start; flex-direction: column; }
+  .details-grid { grid-template-columns: 1fr; }
+}
